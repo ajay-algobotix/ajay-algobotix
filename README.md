@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Ajay and I'm a Software Developer working at Algobotix</h2>
+<h2 align="left">Hi 👋! My name is Ajay and I'm a Flutter Developer working at Algobotix</h2>
 
 ###
 
