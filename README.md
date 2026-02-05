@@ -42,6 +42,5 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/ajay-algobotix/ajay-algobotix/output/snake.svg" alt="Snake animation" />
 
 ###
