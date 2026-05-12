@@ -1,4 +1,4 @@
----
+<br>
 
 ### 🛠 Tech Stack
 
@@ -34,7 +34,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" title="Linux"/>
 </div>
 
----
+<br>
 
 ### 📊 GitHub Stats
 
@@ -50,15 +50,15 @@
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 </div>
 
----
+<br>
 
 ### 🏆 Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ajay-algobotix&theme=algolia&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=1&column=6" />
 </div>
 
----
+<br>
 
 ### 🌐 Connect with me
 
@@ -66,7 +66,7 @@
   <a href="https://linkedin.com/in/YOUR_HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:ajay@algobotix.com">
+  <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://youtube.com/@YOUR_CHANNEL">
@@ -80,7 +80,7 @@
   </a>
 </div>
 
----
+<br>
 
 ### 🐍 Contribution Graph
 
